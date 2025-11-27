@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="report_categories">
+        <item>Plumbing</item>
+        <item>Electrical</item>
+        <item>Furniture</item>
+        <item>Wi-Fi / Network</item>
+        <item>Cleaning</item>
+        <item>Other</item>
+    </string-array>
+</resources>
